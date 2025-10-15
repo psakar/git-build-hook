@@ -29,6 +29,7 @@ public class InstallMojo extends AbstractMojo implements GitRepositoryValidator 
 
     /** The location of git hooks to install into the default hooks directory. */
     @Parameter
+    @Parameter(property = "gitbuildhook.installHooks")
     private final Map<String, String> installHooks = new HashMap<>();
 
     /** Injected MavenProject containing project related information such as base directory. */
